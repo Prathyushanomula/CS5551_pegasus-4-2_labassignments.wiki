@@ -1,0 +1,2 @@
+Welcome to the CS5551_pegasus-4-2_labassignments wiki!
+![](https://github.com/Prathyushanomula/CS5551_pegasus-4-2_labassignments/blob/master/Screenshot%20(28).png)
